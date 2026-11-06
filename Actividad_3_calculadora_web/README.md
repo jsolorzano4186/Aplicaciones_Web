@@ -34,7 +34,8 @@ Objetivo: Aplicar conocimientos de desarrollo web en el cliente.
 
 Abrir `index.html` con Live Server o entrar al link de GitHub Pages.
 
-
+## Link en vivo - Para probar
+https://jsolorzano4186.github.io/Aplicaciones_Web/
 
 \## Integrantes
 
