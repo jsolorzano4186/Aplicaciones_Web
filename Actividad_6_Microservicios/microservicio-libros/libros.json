@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "titulo": "Cien años de soledad",
+    "autor": "García Márquez",
+    "isbn": "978-0307474728",
+    "disponible": false
+  },
+  {
+    "id": 2,
+    "titulo": "Primavera silenciosa",
+    "autor": "Rachel Carson",
+    "isbn": "978-0307474775",
+    "disponible": true
+  }
+]

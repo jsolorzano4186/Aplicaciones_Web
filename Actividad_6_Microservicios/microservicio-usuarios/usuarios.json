@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre": "Ana",
+    "correo": "ana@test.com",
+    "carrera": "Medicina"
+  },
+  {
+    "id": 2,
+    "nombre": "Andres",
+    "correo": "andres@test.com",
+    "carrera": "Idiomas"
+  },
+  {
+    "id": 3,
+    "nombre": "Diego",
+    "correo": "diego@test.com",
+    "carrera": "Bibliotecología"
+  }
+]

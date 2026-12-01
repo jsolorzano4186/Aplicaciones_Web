@@ -1,0 +1,70 @@
+<!-- Frontend Web - Consume las 3 APIs REST -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Biblioteca - Microservicios</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 Biblioteca Digital</h1>
+    <p>Sistema de gestión con Arquitectura de Microservicios</p>
+  </header>
+
+  <!-- Sección Usuarios -->
+  <section>
+    <h2>👤 Usuarios</h2>
+    <!-- Formulario para registrar usuario -->
+    <form id="formUsuario">
+      <input type="text" id="nombreUsuario" placeholder="Nombre" required>
+      <input type="email" id="correoUsuario" placeholder="Correo" required>
+      <input type="text" id="carreraUsuario" placeholder="Carrera">
+      <button type="submit">Registrar Usuario</button>
+    </form>
+    <button onclick="cargarUsuarios()">Consultar Usuarios</button>
+    <table>
+      <thead><tr><th>ID</th><th>Nombre</th><th>Correo</th><th>Carrera</th></tr></thead>
+      <tbody id="tablaUsuarios"></tbody>
+    </table>
+  </section>
+
+  <!-- Sección Libros -->
+  <section>
+    <h2>📖 Libros</h2>
+    <!-- Formulario para registrar libro -->
+    <form id="formLibro">
+      <input type="text" id="tituloLibro" placeholder="Título" required>
+      <input type="text" id="autorLibro" placeholder="Autor" required>
+      <input type="text" id="isbnLibro" placeholder="ISBN">
+      <button type="submit">Registrar Libro</button>
+    </form>
+    <button onclick="cargarLibros()">Consultar Libros</button>
+    <table>
+      <thead><tr><th>ID</th><th>Título</th><th>Autor</th><th>ISBN</th><th>Disponible</th></tr></thead>
+      <tbody id="tablaLibros"></tbody>
+    </table>
+  </section>
+
+  <!-- Sección Préstamos -->
+  <section>
+    <h2>📋 Préstamos</h2>
+    <!-- Formulario para registrar préstamo: valida usuario y libro -->
+    <form id="formPrestamo">
+      <input type="number" id="prestamoUsuarioId" placeholder="ID Usuario" required>
+      <input type="number" id="prestamoLibroId" placeholder="ID Libro" required>
+      <input type="date" id="fechaPrestamo">
+      <input type="date" id="fechaDevolucion">
+      <button type="submit">Registrar Préstamo</button>
+    </form>
+    <p id="mensajePrestamo"></p>
+    <button onclick="cargarPrestamos()">Consultar Historial de Préstamos</button>
+    <table>
+      <thead><tr><th>ID</th><th>Usuario</th><th>Libro</th><th>Fecha Préstamo</th><th>Devolución</th><th>Estado</th></tr></thead>
+      <tbody id="tablaPrestamos"></tbody>
+    </table>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
